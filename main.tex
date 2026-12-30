@@ -1,0 +1,256 @@
+%-------------------------
+% AI Engineer CV in LaTeX
+% Based off of: https://github.com/sb2nov/resume (Jake Gutierrez)
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage[hmargin=0.45in,top=0.28in,bottom=0.2in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{iftex}
+\usepackage[english]{babel}
+\usepackage{fontawesome5}
+\ifPDFTeX
+  \input{glyphtounicode}
+  % Ensure that generate pdf is machine readable/ATS parsable
+  \pdfgentounicode=1
+\fi
+
+\pagestyle{empty}
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+\setlength{\parindent}{0pt}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-2pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\vspace{1pt}\titlerule \vspace{3pt}]
+\titlespacing*{\section}{0pt}{9pt}{4pt}
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{\item\small{#1\vspace{0pt}}}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1.4pt}\item
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \vspace{-1.1pt}\item
+    {\small\textbf{#1} $|$ \emph{#2}}\vspace{-7pt}
+}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\nopagebreak\begin{itemize}[leftmargin=0.15in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+% Plain indented block used by the summary, skills and similar sections
+\newenvironment{resumeBlock}
+  {\begin{itemize}[leftmargin=0.15in, label={}, parsep=0pt]\small\item}
+  {\end{itemize}}
+
+% Publication lists
+\newenvironment{publications}
+  {\begin{enumerate}[leftmargin=0.25in, itemsep=4pt, topsep=2pt, parsep=0pt]\small}
+  {\end{enumerate}}
+
+% Contact line icons sit slightly below the baseline
+\newcommand{\headerIcon}[1]{\raisebox{-0.15\height}{#1}}
+
+% ResearchGate icon
+\newcommand{\researchGateIcon}{%
+  {\setlength{\fboxsep}{1pt}%
+   \fbox{\fontfamily{phv}\fontsize{6}{6}\bfseries\selectfont R\textsuperscript{\fontsize{5}{5}\selectfont G}}}%
+}
+
+\newcommand{\headerSep}{\hspace{0.163in}$|$\hspace{0.163in}}
+\newcommand{\headerSepWide}{\hspace{0.205in}$|$\hspace{0.205in}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape Md. Imrul Kayes} \\ \vspace{2pt}
+    \small Mohakhali, Niketon Bazar Road, Dhaka, Bangladesh \\ \vspace{3.5pt}
+    \headerIcon{\faPhone}\ +880 1764-685852
+    \headerSep
+    \href{mailto:md.imrulkayes6022@gmail.com}{\headerIcon{\faEnvelope}\ \underline{md.imrulkayes6022@gmail.com}}
+    \headerSep
+    \href{https://linkedin.com/in/mdimrulkayestushar}{\headerIcon{\faLinkedin}\ \underline{LinkedIn}}
+    \headerSep
+    \href{https://mdimrulkayes.netlify.app/}{\headerIcon{\faGlobe}\ \underline{Portfolio}}
+    \\ \vspace{2pt}
+    \href{https://scholar.google.com/citations?hl=en&user=Sv3Ts-QAAAAJ}{\headerIcon{\faGraduationCap}\ \underline{Google Scholar}}
+    \headerSepWide
+    \href{https://www.researchgate.net/profile/Md-Imrul-Kayes-2}{\researchGateIcon\ \underline{ResearchGate}}
+    \headerSepWide
+    \href{https://orcid.org/0000-0003-2103-8270}{\headerIcon{\faOrcid}\ \underline{ORCID: 0000-0003-2103-8270}}
+    \headerSepWide
+    \href{https://github.com/mdiktushar}{\headerIcon{\faGithub}\ \underline{GitHub}}
+\end{center}
+\vspace{-10pt}
+
+
+%-----------PROFILE-----------
+\section{AI Research Engineer Profile}
+\begin{resumeBlock}
+    Deep learning and computer vision researcher with a strong publication record in generative models (GANs), Vision Transformers, and medical image analysis. Builds CNN, GAN and ViT pipelines in \textbf{PyTorch} and \textbf{TensorFlow}, and has shipped \textbf{LLM-powered features} (GPT embeddings, semantic vector search) in production web platforms. Seeking AI/ML Engineer and applied research roles.
+\end{resumeBlock}
+
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+\begin{resumeBlock}
+    \textbf{AI \& Deep Learning}: \textbf{PyTorch}, \textbf{TensorFlow}, Scikit-learn, CNNs, \textbf{GANs}, \textbf{Vision Transformers (ViT)}, Image-to-Image Translation, AdaIN Stylization\par
+    \vspace{1pt}
+    \textbf{Computer Vision \& Medical Imaging}: \textbf{OpenCV}, Thin Plate Spline (TPS) Warping, Landmark-Guided Geometric Deformation, Medical Image Classification\par
+    \vspace{1pt}
+    \textbf{LLMs \& Retrieval}: OpenAI GPT Embeddings, Semantic Vector Search, GPT-Powered Chat Assistants, Data Vectorization\par
+    \vspace{1pt}
+    \textbf{Programming Languages}: \textbf{Python}, C, C++, PHP, JavaScript, SQL\par
+    \vspace{1pt}
+    \textbf{Backend \& Databases}: Laravel, RESTful APIs, MySQL, PostgreSQL, Database Design \& Optimization, Stripe \& PayPal Integration\par
+    \vspace{1pt}
+    \textbf{Tools \& Deployment}: Git, GitHub, Linux/Ubuntu, Nginx, Apache, VPS Deployment, LaTeX, Markdown
+\end{resumeBlock}
+
+
+%-----------RESEARCH EXPERIENCE-----------
+\section{Research Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Chittagong University of Engineering and Technology (CUET)}{September 2022 -- Present}
+      {Graduate Researcher (M.Sc. Thesis) -- \textbf{Current}}{Chattogram, Bangladesh}
+      \resumeItemListStart
+        \resumeItem{Investigating \textbf{deep generative models (GANs)} and geometric deformations for landmark-guided facial caricature synthesis.}
+        \resumeItem{Developed a \textbf{Thin Plate Spline (TPS) Transformer} and affine warping frameworks, authoring peer-reviewed IEEE papers.}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Bangladesh Army Int'l Univ. of Science and Technology (BAIUST)}{January 2020 -- December 2021}
+      {Undergraduate Researcher}{Cumilla, Bangladesh}
+      \resumeItemListStart
+        \resumeItem{Designed efficient, lightweight \textbf{Convolutional Neural Network} models for real-time carcinogenic polyp detection in endoscopic imaging.}
+        \resumeItem{Authored research awarded \textbf{Best Paper Award} at IEEE ICISET 2022 and published in BAIUST Academic Journal.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------INDUSTRY EXPERIENCE-----------
+\section{Industry Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Mediusware}{December 2025 -- Present}
+      {Software Engineer -- Level II}{Dhaka, Bangladesh}
+      \resumeItemListStart
+        \resumeItem{Design scalable web architectures, \textbf{REST APIs}, and relational databases; mentor engineers on OOP and design patterns.}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Softvence Agency}{May 2024 -- November 2025}
+      {Laravel Developer}{Dhaka, Bangladesh}
+      \resumeItemListStart
+        \resumeItem{Engineered production \textbf{REST APIs}, payment integrations (Stripe, PayPal), and managed cloud VPS deployment pipelines.}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Business Automation Ltd. -- OCPL}{July 2021 -- September 2021}
+      {Software Developer Intern}{Dhaka, Bangladesh}
+      \resumeItemListStart
+        \resumeItem{Developed dynamic web modules, database optimization queries, and backend services in PHP/Laravel.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Key AI \& Technical Projects}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading
+      {GeoCaricature \& CariWarp Frameworks}{Python, PyTorch, OpenCV, Deep Learning}
+      \resumeItemListStart
+        \resumeItem{Engineered landmark-guided affine warping and Thin Plate Spline Transformer pipelines with AdaIN neural stylization for artistic facial caricature generation.}
+      \resumeItemListEnd
+    \resumeProjectHeading
+      {MyOps: AI-Powered Operations Platform}{React, Laravel, PostgreSQL, Vector Search, LLM}
+      \resumeItemListStart
+        \resumeItem{Integrated \textbf{GPT-powered} AI chat and \textbf{data vectorization} for \textbf{semantic search}, reporting, and business insight generation.}
+        \resumeItem{Architected an enterprise platform integrating OpenAI GPT embeddings and automated operational analytics.}
+      \resumeItemListEnd
+    \resumeProjectHeading
+      {PolypNet: Diagnostic Medical Vision Framework}{Python, TensorFlow, Medical Image Analysis}
+      \resumeItemListStart
+        \resumeItem{Designed stacked lightweight \textbf{CNN} architectures for automated identification of carcinogenic colorectal polyps with low inference latency.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------PUBLICATIONS-----------
+\section{Publications}
+\hspace{0.15in}{\small\textbf{Peer-Reviewed Journal \& Conference Publications}}
+\begin{publications}
+    \item Chowdhury, N., \textbf{Kayes, M. I.}, \& Deb, K. (2026). CariWarp: A User-Controlled Landmark-Guided Affine Warping Framework for Geometrical Visage Caricature Generation. In \textit{2026 IEEE 3rd International Conference on Computing, Applications and Systems (COMPAS)}, pp. 1--6. IEEE.
+    \item \textbf{Kayes, M. I.}, Al Mubin, A., \& Deb, K. (2025). GeoCaricature: A Landmark-Guided Thin Plate Spline Transformer Framework for Geometric Anamorphic Facial Caricature Generation. In \textit{2025 28th International Conference on Computer and Information Technology (ICCIT)}, pp. 3264--3269. IEEE.
+    \item \textbf{Kayes, M. I.}, Prova, S. A., Chakma, R., Tasnim, N., \& Ahmed, M. (2025). Enhanced Facial Emotion Recognition Through \textbf{Vision Transformer} Architecture with Adaptive Training Strategies. In \textit{2025 IEEE International Women in Engineering (WIE) Conference on Electrical and Computer Engineering (WIECON-ECE)}, pp. 620--625. IEEE.
+    \item Tasnim, N., Mamun, A., \& \textbf{Kayes, M. I.} (2025). PolypNet: A Lightweight CNN Framework for Early Detection of Colorectal Polyps Using Deep Learning. \textit{International Journal on Recent and Innovation Trends in Computing and Communication (IJRITCC)}, 13(1), 222--234.
+    \item \textbf{Kayes, M. I.}, Prome, R. F., Noor, M., Bhowmik, S., \& Ahmed, M. (2022). An Efficient and Lightweight Convolutional Neural Network for Carcinogenic Polyp Identification. In \textit{2022 International Conference on Innovations in Science, Engineering and Technology (ICISET)}, pp. 278--283. IEEE. \textbf{[Best Paper Award]}
+    \item Ahmed, M., Bhowmik, S., \textbf{Kayes, M. I.}, Prome, R. F., \& Noor, M. (2021). A Fast-trained Stacked Convolutional Neural Network for Effectively Recognizing Carcinogenic Polyp. \textit{BAIUST Academic Journal}, 2(1), 1--18.
+\end{publications}
+\vspace{6pt}
+
+\hspace{0.15in}{\small\textbf{Accepted \& Forthcoming Papers}}
+\begin{publications}
+    \item Al Mubin, A., \textbf{Kayes, M. I.}, \& Deb, K. (2025). Unpaired Caricature Generation with TPS-Based Warping and AdaIN Stylization. In \textit{Proceedings of the 3rd International Conference on Big Data, IoT, and Machine Learning (BIM 2025)}, Taylor \& Francis Book Chapter. \textbf{[Accepted]}
+\end{publications}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Chittagong University of Engineering and Technology (CUET)}{September 2022 -- Present}
+      {Master of Science in Computer Science and Engineering}{Chattogram, Bangladesh}
+      \resumeItemListStart
+        \resumeItem{Status: In thesis phase (research-focused curriculum).}
+        \resumeItem{Thesis: Deep Learning and Generative Adversarial Networks (GANs) for Landmark-Guided Facial Caricature Generation.}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Bangladesh Army Int'l Univ. of Science and Technology (BAIUST)}{2017 -- 2021}
+      {Bachelor of Science in Computer Science and Engineering}{Cumilla, Bangladesh}
+      \resumeItemListStart
+        \resumeItem{Academic Standing: \textbf{CGPA 3.78} out of 4.00.}
+        \resumeItem{Undergraduate Thesis: Convolutional Neural Network architectures for carcinogenic polyp identification in diagnostic images.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------PROBLEM SOLVING-----------
+\section{Problem Solving \& Competitive Programming}
+\begin{resumeBlock}
+    \textbf{Codeforces}: 82 rated contests, 600+ problems solved. [\href{http://codeforces.com/profile/mdiktushar}{\underline{codeforces.com/profile/mdiktushar}}]\par
+    \vspace{1pt}
+    \textbf{LeetCode \& StopStalk}: Active problem solver on algorithms \& data structures. [\href{https://leetcode.com/u/mdiktushar/}{\underline{LeetCode}} $|$ \href{https://www.stopstalk.com/user/profile/mdiktushar}{\underline{StopStalk}}]
+\end{resumeBlock}
+
+
+%-----------HONORS AND CERTIFICATIONS-----------
+\section{Honors, Awards \& Certifications}
+\begin{resumeBlock}
+    \textbf{Best Paper Award}: IEEE ICISET 2022 (Medical Imaging Research).\par
+    \vspace{1pt}
+    \textbf{Professional Certifications}: AWS Cloud Technical Essentials (AWS), Fundamentals of Backend Engineering (Udemy), Employability Skills (Wadhwani Foundation).
+\end{resumeBlock}
+
+\end{document}
