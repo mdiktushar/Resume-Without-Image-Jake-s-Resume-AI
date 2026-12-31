@@ -30,14 +30,14 @@
 \titleformat{\section}{
   \vspace{-2pt}\scshape\raggedright\large\bfseries
 }{}{0em}{}[\vspace{1pt}\titlerule \vspace{3pt}]
-\titlespacing*{\section}{0pt}{9pt}{4pt}
+\titlespacing*{\section}{0pt}{3pt}{2pt}
 
 %-------------------------
 % Custom commands
 \newcommand{\resumeItem}[1]{\item\small{#1\vspace{0pt}}}
 
 \newcommand{\resumeSubheading}[4]{
-  \vspace{-1.4pt}\item
+  \vspace{-3pt}\item
     \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
       \textbf{#1} & \textbf{\small #2} \\
       \textit{\small#3} & \textit{\small #4} \\
@@ -54,7 +54,7 @@
 
 \newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
-\newcommand{\resumeItemListStart}{\nopagebreak\begin{itemize}[leftmargin=0.15in]}
+\newcommand{\resumeItemListStart}{\nopagebreak\begin{itemize}[leftmargin=0.15in, itemsep=0pt, parsep=1pt]}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
 
 % Plain indented block used by the summary, skills and similar sections
@@ -64,7 +64,7 @@
 
 % Publication lists
 \newenvironment{publications}
-  {\begin{enumerate}[leftmargin=0.25in, itemsep=4pt, topsep=2pt, parsep=0pt]\small}
+  {\begin{enumerate}[leftmargin=0.25in, itemsep=0pt, topsep=1pt, parsep=0pt]\small}
   {\end{enumerate}}
 
 % Contact line icons sit slightly below the baseline
@@ -104,7 +104,7 @@
     \headerSepWide
     \href{https://github.com/mdiktushar}{\headerIcon{\faGithub}\ \underline{GitHub}}
 \end{center}
-\vspace{-10pt}
+\vspace{-4pt}
 
 
 %-----------PROFILE-----------
@@ -176,23 +176,35 @@
 
 
 %-----------PROJECTS-----------
-\section{Key AI \& Technical Projects}
+\section{AI Projects}
   \resumeSubHeadingListStart
     \resumeProjectHeading
       {GeoCaricature \& CariWarp Frameworks}{Python, PyTorch, OpenCV, Deep Learning}
       \resumeItemListStart
-        \resumeItem{Engineered landmark-guided affine warping and Thin Plate Spline Transformer pipelines with AdaIN neural stylization for artistic facial caricature generation.}
-      \resumeItemListEnd
-    \resumeProjectHeading
-      {MyOps: AI-Powered Operations Platform}{React, Laravel, PostgreSQL, Vector Search, LLM}
-      \resumeItemListStart
-        \resumeItem{Integrated \textbf{GPT-powered} AI chat and \textbf{data vectorization} for \textbf{semantic search}, reporting, and business insight generation.}
-        \resumeItem{Architected an enterprise platform integrating OpenAI GPT embeddings and automated operational analytics.}
+        \resumeItem{Engineered affine warping and TPS Transformer pipelines with AdaIN stylization for facial caricature generation.}
       \resumeItemListEnd
     \resumeProjectHeading
       {PolypNet: Diagnostic Medical Vision Framework}{Python, TensorFlow, Medical Image Analysis}
       \resumeItemListStart
         \resumeItem{Designed stacked lightweight \textbf{CNN} architectures for automated identification of carcinogenic colorectal polyps with low inference latency.}
+      \resumeItemListEnd
+    \resumeProjectHeading
+      {MyOps: AI-Powered Operations Platform}{React, Laravel, PostgreSQL, Vector Search, LLM $|$ \href{https://www.myops.ai/}{\underline{myops.ai}}}
+      \resumeItemListStart
+        \resumeItem{Built a broker-focused real estate operations platform for listings, agents, finance, and performance workflows.}
+        \resumeItem{Integrated \textbf{GPT-powered} chat and \textbf{data vectorization} for \textbf{semantic search}, reporting, and business insights.}
+      \resumeItemListEnd
+    \resumeProjectHeading
+      {Basic Training}{Laravel, Livewire, React, AI Chatbot $|$ \href{https://tccbasictraining.com/}{\underline{tccbasictraining.com}}}
+      \resumeItemListStart
+        \resumeItem{Built a training platform that structures onboarding and tracks new team members' progress and readiness.}
+        \resumeItem{Integrated an \textbf{AI chatbot} into the training platform.}
+      \resumeItemListEnd
+    \resumeProjectHeading
+      {Trophy Club LMS}{Laravel, Livewire, AI Chatbot $|$ \href{https://trophyclublms.com/login}{\underline{trophyclublms.com/login}}}
+      \resumeItemListStart
+        \resumeItem{Developed an LMS with role-based course access and training workflows for administrators, trainers, and members.}
+        \resumeItem{Integrated an \textbf{AI chatbot} into the LMS.}
       \resumeItemListEnd
   \resumeSubHeadingListEnd
 
@@ -208,7 +220,7 @@
     \item \textbf{Kayes, M. I.}, Prome, R. F., Noor, M., Bhowmik, S., \& Ahmed, M. (2022). An Efficient and Lightweight Convolutional Neural Network for Carcinogenic Polyp Identification. In \textit{2022 International Conference on Innovations in Science, Engineering and Technology (ICISET)}, pp. 278--283. IEEE. \textbf{[Best Paper Award]}
     \item Ahmed, M., Bhowmik, S., \textbf{Kayes, M. I.}, Prome, R. F., \& Noor, M. (2021). A Fast-trained Stacked Convolutional Neural Network for Effectively Recognizing Carcinogenic Polyp. \textit{BAIUST Academic Journal}, 2(1), 1--18.
 \end{publications}
-\vspace{6pt}
+\vspace{2pt}
 
 \hspace{0.15in}{\small\textbf{Accepted \& Forthcoming Papers}}
 \begin{publications}
