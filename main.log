@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.9.15)  31 DEC 2026 15:56
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.9.15)  1 JAN 2027 12:20
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -378,8 +378,14 @@ L3 programming layer <2024-01-22>
 
 LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
-Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 8F42DFFDAB22F387199DEED917334B53;1381.
+
+Package rerunfilecheck Warning: File `main.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+Package rerunfilecheck Info: Checksums for `main.out':
+(rerunfilecheck)             Before: 8F42DFFDAB22F387199DEED917334B53;1381
+(rerunfilecheck)             After:  3C4D0BD9589DE50AA884477BD219AADD;1363.
  ) 
 Here is how much of TeX's memory you used:
  12958 strings out of 476182
@@ -400,7 +406,7 @@ mbxti10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmcsc
 share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/share/t
 exlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb></usr/share/texlive
 /texmf-dist/fonts/type1/urw/helvetic/uhvb8a.pfb>
-Output written on main.pdf (2 pages, 167226 bytes).
+Output written on main.pdf (2 pages, 167199 bytes).
 PDF statistics:
  145 PDF objects out of 1000 (max. 8388607)
  115 compressed objects within 2 object streams
